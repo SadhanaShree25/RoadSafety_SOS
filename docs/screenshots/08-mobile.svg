@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" rx="32" fill="#0f172a" stroke="#334155" stroke-width="4"/>
+  <rect x="0" y="0" width="390" height="56" fill="#0f172a"/>
+  <text x="48" y="36" fill="#fff" font-family="Segoe UI,sans-serif" font-size="16" font-weight="600">Dashboard</text>
+  <rect x="300" y="16" width="64" height="32" rx="16" fill="#ef4444"/>
+  <text x="318" y="36" fill="#fff" font-size="12" font-weight="700">SOS</text>
+  <rect x="16" y="72" width="170" height="80" rx="12" fill="#1e293b"/>
+  <rect x="196" y="72" width="178" height="80" rx="12" fill="#1e293b"/>
+  <rect x="16" y="170" width="358" height="200" rx="12" fill="#1e293b" stroke="#22d3ee"/>
+  <circle cx="330" cy="780" r="36" fill="#ef4444"/>
+  <text x="318" y="786" fill="#fff" font-size="12" font-weight="700">SOS</text>
+  <text x="16" y="820" fill="#64748b" font-size="10">08-mobile.png  390×844</text>
+</svg>

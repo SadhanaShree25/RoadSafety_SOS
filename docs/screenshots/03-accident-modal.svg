@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#450a0a"/>
+  <rect x="120" y="80" width="560" height="440" rx="24" fill="#1e293b" stroke="#ef4444" stroke-width="3"/>
+  <circle cx="400" cy="180" r="40" fill="none" stroke="#ef4444" stroke-width="4"/>
+  <text x="400" y="190" text-anchor="middle" fill="#ef4444" font-size="36">!</text>
+  <text x="400" y="260" text-anchor="middle" fill="#fff" font-family="Segoe UI,sans-serif" font-size="24" font-weight="700">Possible Accident Detected</text>
+  <text x="400" y="320" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI,sans-serif" font-size="32">Sending alert in 10s</text>
+  <rect x="160" y="400" width="480" height="56" rx="12" fill="#fff"/>
+  <text x="400" y="435" text-anchor="middle" fill="#991b1b" font-family="Segoe UI,sans-serif" font-size="18" font-weight="700">I'm OK  Cancel Alert</text>
+</svg>
